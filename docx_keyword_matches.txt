@@ -1,0 +1,41 @@
+ROOT: C:\Users\P.Bhargav\OneDrive\Documents
+FILE: C:\Users\P.Bhargav\OneDrive\Documents\Aim.docx
+
+---
+
+FILE: C:\Users\P.Bhargav\OneDrive\Documents\Compiler construction.docx
+
+---
+
+FILE: C:\Users\P.Bhargav\OneDrive\Documents\corses info'\info corse details.docx
+P15: Outdoor Team Development Programs
+P19: Strong teams are the foundation of organizational success. This program is designed to strengthen collaboration, trust, and interpersonal connections among team members through engaging and experiential learning activities. Participants develop stronger working relationships, improve communication, and learn how to work together more effectively toward shared goals. Through a blend of structured workshops, team challenges, and interactive experiences, the program fosters a culture of collaboration, engagement, and collective success.
+P32: Outdoor Team Development Programs
+
+---
+
+FILE: C:\Users\P.Bhargav\OneDrive\Documents\indivigual corse info.docx
+P14: Outdoor Team Development Programs
+P18: Strong teams are the foundation of organizational success. This program is designed to strengthen collaboration, trust, and interpersonal connections among team members through engaging and experiential learning activities. Participants develop stronger working relationships, improve communication, and learn how to work together more effectively toward shared goals. Through a blend of structured workshops, team challenges, and interactive experiences, the program fosters a culture of collaboration, engagement, and collective success.
+P31: Outdoor Team Development Programs
+
+---
+
+FILE: C:\Users\P.Bhargav\OneDrive\Documents\info corse details.docx
+ERROR opening file: [Errno 13] Permission denied: 'C:\\Users\\P.Bhargav\\OneDrive\\Documents\\info corse details.docx'
+FILE: C:\Users\P.Bhargav\OneDrive\Documents\src.docx
+
+---
+
+FILE: C:\Users\P.Bhargav\OneDrive\Documents\WPR 6 26 BHARGAV.docx
+
+---
+
+FILE: C:\Users\P.Bhargav\OneDrive\Documents\WPR 7 26 BHARGAV.docx
+
+---
+
+FILE: C:\Users\P.Bhargav\OneDrive\Documents\WPR 8 26 BHARGAV.docx
+
+---
+
